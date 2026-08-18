@@ -1,0 +1,22 @@
+# CheckNumber TikTok Number Checker API
+> Official integration context generated from the checked API expansion manifest.
+
+## Canonical resources
+- [tiktok](https://docs.checknumber.ai/tiktok-checker)
+
+## Contract facts
+- API base URL: https://api.checknumber.ai
+- Authentication: `X-API-Key` request header
+- API key environment variable: `CHECKNUMBER_API_KEY`
+- Processing mode: async_bulk
+- Current prices are not embedded; use the official pricing page.
+
+## Products
+- `tiktok`: Number Checker · input `phone` · fields: number, activated, username, uid
+
+## Safety
+- Process only identifiers you are authorized to verify.
+- Do not expose API keys in browser code or commit secrets.
+- An undetermined result is not a confirmed negative.
+
+Last reviewed: 2026-08-18.
